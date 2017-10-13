@@ -2,3 +2,8 @@
 ### Gestión de los instructores de curso de interés.
 
 Esta aplicación permitirá crear curso de interés por los instructores y realizar a los instructores que permite con un determinado curso.
+
+### Entities
+
+A continuación presentamos el diagrama de clases del paquete de entidades:
+![imagen](/Users/danhuang/Downloads/ECP-instructor-course.png)
