@@ -8,3 +8,11 @@ Esta aplicación permitirá crear curso de interés por los instructores y reali
 A continuación presentamos el diagrama de clases del paquete de entidades:
 
 ![imagen](https://github.com/mikdan/APAW-ECP2-DanHuang/blob/master/docs/ECP-instructor-course.png)
+
+# API Rest
+
+### crear un nuevo curso POST /course
+
+Admite varios instructors al mismo curso
+
+
