@@ -53,6 +53,15 @@ Admite varios instructors al mismo curso
 | --------------------- | ------------------------------------- | -------------------------------------- |
 |                       | OK (200)                              |  BAD_REQUEST(400)                      |
 |                       | {"id":1,"firstName":Juan,"lastName":Rodriguez,"hireDate": 13/oct/2017,"idCourse":1}  | {"error":"InstructorIdNotFoundException"}       {"error":"RequestInvalidException"}    |
+
+### Eliminar un instructor DELETE/instructor/{id}
+
+* Ejemplo: DELETE/instructor/{1}
+
+| Entrada               |  Respuesta                            |  
+| --------------------- | ------------------------------------- | 
+|                       | OK (200)                              | 
+|                       | {"id":1,"firstName":Juan,"lastName":Rodriguez,"hireDate": 13/oct/2017}  |
  
 
 
