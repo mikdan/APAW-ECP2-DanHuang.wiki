@@ -15,4 +15,25 @@ A continuación presentamos el diagrama de clases del paquete de entidades:
 
 Admite varios instructors al mismo curso
 
+* Ejemplo: POST/course{course1:5}
+
+| Entrada               |  Respuesta      |  Respuesta sin algún o repetir un mismo| 
+| --------------------- | --------------- | -------------------------------------- |
+| title de curso: String| CREATED(201)    |  BAD_REQUEST(400)                      |
+| creditos de curso: int|                 | {"error":"FieldInvalidException"}      |
+|                       |                 | {"error":"CourseExistException"}       |
+
+### Leer un curso GET /course/{id}
+
+* Ejemplo: GET/course/1
+
+| Entrada               |  Respuesta                            |  Respuesta si id no existe ó no entero | 
+| --------------------- | ------------------------------------- | -------------------------------------- |
+|                       | OK (200)                              |  BAD_REQUEST(400)                      |
+|                       | {"id":1,"title":course1,"credits":5}  | {"error":"FieldInvalidException"}      |
+|                       |                                       | {"error":"CourseExistException"}       |
+
+
+
+
 
