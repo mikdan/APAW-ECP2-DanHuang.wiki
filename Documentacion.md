@@ -33,6 +33,29 @@ Admite varios instructors al mismo curso
 |                       | {"id":1,"title":course1,"credits":5}  | {"error":"FieldInvalidException"}      |
 |                       |                                       | {"error":"CourseExistException"}       |
 
+### Crear un nuevo instructor POST/instructor 
+
+* Ejemplo: POST/instructor("Juan:Rodriguez:13/oct/2017:1")) 
+
+| Entrada               |  Respuesta      |  Respuesta si id no existe ó no entero | 
+| --------------------- | --------------- | -------------------------------------- |
+| firstName: String     | CREATED(201)    |  BAD_REQUEST(400)                      |
+| lastName: String      |                 | {"error":"FieldInvalidException"}      |
+| hireDate: Calendar    |                 | {"error":"instructorIdNotFoundException"}       |
+| idCourse:int          |                 | {"error":"CourseExistException"}       |
+
+
+### Leer instructor GET /instructor/{id}
+
+* Ejemplo: GET/instructor/1
+
+| Entrada               |  Respuesta                            |  Respuesta si id no existe ó no entero | 
+| --------------------- | ------------------------------------- | -------------------------------------- |
+|                       | OK (200)                              |  BAD_REQUEST(400)                      |
+|                       | {"id":1,"firstName":Juan,"lastName":Rodriguez,"hireDate": 13/oct/2017,"idCourse":1}  | {"error":"InstructorIdNotFoundException"}       {"error":"RequestInvalidException"}    |
+ 
+
+
 
 
 
